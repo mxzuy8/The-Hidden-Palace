@@ -86,7 +86,13 @@ public class QuestUIController : MonoBehaviour
         ActiveQuestDescription = selectedQuestDescription;
         HasActiveQuest = true;
 
-        activeQuestText.text = ActiveQuestTitle + "\n" + ActiveQuestDescription;
+        activeQuestText.text =
+    ActiveQuestTitle +
+    "\n\nMục tiêu:\n" +
+    "• Đi đến khu vực khảo sát trong trại\n" +
+    "• Thu thập mảnh ghép thứ nhất (0/1)\n" +
+    "• Thu thập mảnh ghép thứ hai (0/1)\n" +
+    "• Giải mã và mở rương khóa";
 
         Debug.Log("Đã nhận nhiệm vụ: " + ActiveQuestTitle);
 
