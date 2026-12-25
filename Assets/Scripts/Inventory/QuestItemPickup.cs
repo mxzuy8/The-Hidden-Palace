@@ -58,16 +58,21 @@ public class QuestItemPickup : MonoBehaviour
 
     void CollectItem()
     {
-        isCollected = true;
-
         if (InventoryManager.Instance != null)
         {
             InventoryManager.Instance.AddItem(itemName);
+
+            QuestUIController.CollectFragment();
+
+            Debug.Log("Đã nhặt mảnh ghi chép: " + itemName);
         }
         else
         {
             Debug.LogWarning("Không tìm thấy InventoryManager!");
+            return;
         }
+
+        isCollected = true;
 
         if (pickupPrompt != null)
         {

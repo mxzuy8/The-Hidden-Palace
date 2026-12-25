@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 12a8e182b7e897b40ad31d0a68bc4cce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6078103054978886437
+    second: Golden Pixel Key Asset Sheet_0
+  - first:
+      213: -4162649945351763136
+    second: Golden Pixel Key Asset Sheet_1
+  - first:
+      213: 1944240452537047054
+    second: Golden Pixel Key Asset Sheet_2
+  - first:
+      213: -1902803517224185839
+    second: Golden Pixel Key Asset Sheet_3
+  - first:
+      213: -2675895885064522863
+    second: Golden Pixel Key Asset Sheet_4
+  - first:
+      213: 9218729540348064645
+    second: Golden Pixel Key Asset Sheet_5
+  - first:
+      213: -6159449587933088068
+    second: Golden Pixel Key Asset Sheet_6
+  - first:
+      213: -2869272870408764527
+    second: Golden Pixel Key Asset Sheet_7
+  - first:
+      213: -1777082817649187922
+    second: Golden Pixel Key Asset Sheet_8
+  - first:
+      213: 8493834867304707958
+    second: Golden Pixel Key Asset Sheet_9
+  - first:
+      213: -8097972073712404399
+    second: Golden Pixel Key Asset Sheet_10
+  - first:
+      213: 1235619847101938254
+    second: Golden Pixel Key Asset Sheet_11
+  - first:
+      213: 1450619539637340291
+    second: Golden Pixel Key Asset Sheet_12
+  - first:
+      213: 8906978650129759821
+    second: Golden Pixel Key Asset Sheet_13
+  - first:
+      213: -1315859568964473201
+    second: Golden Pixel Key Asset Sheet_14
+  - first:
+      213: 1378247305049309713
+    second: Golden Pixel Key Asset Sheet_15
+  - first:
+      213: 9087618067242213603
+    second: Golden Pixel Key Asset Sheet_16
+  - first:
+      213: -9112671039835526347
+    second: Golden Pixel Key Asset Sheet_17
+  - first:
+      213: 2200458492149212906
+    second: Golden Pixel Key Asset Sheet_18
+  - first:
+      213: 3224360840846332499
+    second: Golden Pixel Key Asset Sheet_19
+  - first:
+      213: 5743838590136931609
+    second: Golden Pixel Key Asset Sheet_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AncientKey_World
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 259
+        width: 426
+        height: 619
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 2, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bab3c7682c95450800000000000000
+      internalID: 6078103054978886437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 60
+        width: 693
+        height: 873
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b420bedeb4b36c0800000000000000
+      internalID: -4162649945351763136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 863
+        width: 221
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e085a6bf3645bfa10800000000000000
+      internalID: 1944240452537047054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 741
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1101d765842e795e0800000000000000
+      internalID: -1902803517224185839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 791
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193bccabede4ddad0800000000000000
+      internalID: -2675895885064522863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 626
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583b8dc8ca18fef70800000000000000
+      internalID: 9218729540348064645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 567
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb67253eb3d358aa0800000000000000
+      internalID: -6159449587933088068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 519
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193ce93c68b4e28d0800000000000000
+      internalID: -2869272870408764527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 495
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3e19db7988657e0800000000000000
+      internalID: -1777082817649187922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 239
+        width: 238
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677368e3fc920e570800000000000000
+      internalID: 8493834867304707958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 223
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158b659cd493e9f80800000000000000
+      internalID: -8097972073712404399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 219
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4afeef44bdc52110800000000000000
+      internalID: 1235619847101938254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 174
+        width: 167
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388035c19c2a12410800000000000000
+      internalID: 1450619539637340291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 172
+        width: 78
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ef8fe14e1fb9b70800000000000000
+      internalID: 8906978650129759821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 189
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ee29991b02dbde0800000000000000
+      internalID: -1315859568964473201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 185
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1128a162f94802310800000000000000
+      internalID: 1378247305049309713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 199
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0e460eb74bd1e70800000000000000
+      internalID: 9087618067242213603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 73
+        width: 164
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b2d9368f9498180800000000000000
+      internalID: -9112671039835526347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 175
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6ab8f0759998e10800000000000000
+      internalID: 2200458492149212906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 175
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3525352f91b3fbc20800000000000000
+      internalID: 3224360840846332499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pixel Key Asset Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 53
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915da4cf3c636bf40800000000000000
+      internalID: 5743838590136931609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AncientKey_World: 6078103054978886437
+      Golden Pixel Key Asset Sheet_1: -4162649945351763136
+      Golden Pixel Key Asset Sheet_10: -8097972073712404399
+      Golden Pixel Key Asset Sheet_11: 1235619847101938254
+      Golden Pixel Key Asset Sheet_12: 1450619539637340291
+      Golden Pixel Key Asset Sheet_13: 8906978650129759821
+      Golden Pixel Key Asset Sheet_14: -1315859568964473201
+      Golden Pixel Key Asset Sheet_15: 1378247305049309713
+      Golden Pixel Key Asset Sheet_16: 9087618067242213603
+      Golden Pixel Key Asset Sheet_17: -9112671039835526347
+      Golden Pixel Key Asset Sheet_18: 2200458492149212906
+      Golden Pixel Key Asset Sheet_19: 3224360840846332499
+      Golden Pixel Key Asset Sheet_2: 1944240452537047054
+      Golden Pixel Key Asset Sheet_20: 5743838590136931609
+      Golden Pixel Key Asset Sheet_3: -1902803517224185839
+      Golden Pixel Key Asset Sheet_4: -2675895885064522863
+      Golden Pixel Key Asset Sheet_5: 9218729540348064645
+      Golden Pixel Key Asset Sheet_6: -6159449587933088068
+      Golden Pixel Key Asset Sheet_7: -2869272870408764527
+      Golden Pixel Key Asset Sheet_8: -1777082817649187922
+      Golden Pixel Key Asset Sheet_9: 8493834867304707958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

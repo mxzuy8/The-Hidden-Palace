@@ -19,14 +19,15 @@ public class QuestUIController : MonoBehaviour
     public GameObject dialoguePanel;
     public TMP_Text activeQuestText;
 
-    // Nhiệm vụ người chơi đang chọn
     private string selectedQuestTitle;
     private string selectedQuestDescription;
 
-    // Nhiệm vụ người chơi đã nhận
     public static string ActiveQuestTitle;
     public static string ActiveQuestDescription;
     public static bool HasActiveQuest = false;
+
+    // Tiến độ nhiệm vụ 1
+    public static int CollectedFragments = 0;
 
     void Start()
     {
@@ -86,16 +87,52 @@ public class QuestUIController : MonoBehaviour
         ActiveQuestDescription = selectedQuestDescription;
         HasActiveQuest = true;
 
-        activeQuestText.text =
-    ActiveQuestTitle +
-    "\n\nMục tiêu:\n" +
-    "• Đi đến khu vực khảo sát trong trại\n" +
-    "• Thu thập mảnh ghép thứ nhất (0/1)\n" +
-    "• Thu thập mảnh ghép thứ hai (0/1)\n" +
-    "• Giải mã và mở rương khóa";
+        if (ActiveQuestTitle.Contains("Dấu vết trong khu trại"))
+        {
+            CollectedFragments = 0;
+            UpdateQuestProgress();
+        }
+        else
+        {
+            activeQuestText.text =
+                ActiveQuestTitle + "\n\n" + ActiveQuestDescription;
+        }
 
         Debug.Log("Đã nhận nhiệm vụ: " + ActiveQuestTitle);
 
         dialoguePanel.SetActive(false);
+    }
+
+    public static void CollectFragment()
+    {
+        if (!HasActiveQuest ||
+            !ActiveQuestTitle.Contains("Dấu vết trong khu trại"))
+            return;
+
+        if (CollectedFragments >= 2)
+            return;
+
+        CollectedFragments++;
+
+        QuestUIController controller =
+            FindAnyObjectByType<QuestUIController>();
+
+        if (controller != null)
+            controller.UpdateQuestProgress();
+
+        Debug.Log("Đã thu thập " + CollectedFragments + "/2 mảnh ghi chép.");
+    }
+
+    void UpdateQuestProgress()
+    {
+        activeQuestText.text =
+            ActiveQuestTitle +
+            "\n\nMục tiêu:\n" +
+            "• Đi đến khu vực khảo sát trong trại\n" +
+            "• Thu thập mảnh ghép thứ nhất (" +
+            Mathf.Min(CollectedFragments, 1) + "/1)\n" +
+            "• Thu thập mảnh ghép thứ hai (" +
+            Mathf.Max(CollectedFragments - 1, 0) + "/1)\n" +
+            "• Giải mã và mở rương khóa";
     }
 }
