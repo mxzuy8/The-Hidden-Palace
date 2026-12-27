@@ -26809,6 +26809,7 @@ MonoBehaviour:
   submitButton: {fileID: 971531678}
   resultText: {fileID: 992919975}
   chestCodePanel: {fileID: 2011932033}
+  chestCanvasGroup: {fileID: 2011932038}
   chestAnimator: {fileID: 1021825071}
   ancientKey: {fileID: 823957277}
   correctCode: 3142

@@ -11,6 +11,8 @@ public class ChestCodePuzzle : MonoBehaviour
     public Button submitButton;
     public TMP_Text resultText;
     public GameObject chestCodePanel;
+    public CanvasGroup chestCanvasGroup;
+
 
     [Header("Chest Animation")]
     public Animator chestAnimator;
@@ -34,6 +36,10 @@ public class ChestCodePuzzle : MonoBehaviour
         if (codeInput.text.Trim() == correctCode)
         {
             chestOpened = true;
+
+            chestCanvasGroup.alpha = 0;
+            chestCanvasGroup.interactable = false;
+            chestCanvasGroup.blocksRaycasts = false;
 
             resultText.text = "Chính xác! Rương đã được mở.";
 

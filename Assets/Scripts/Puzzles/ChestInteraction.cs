@@ -47,6 +47,15 @@ public class ChestInteraction : MonoBehaviour
             Keyboard.current != null &&
             Keyboard.current.eKey.wasPressedThisFrame)
         {
+            CanvasGroup group = chestCodePanel.GetComponent<CanvasGroup>();
+
+            if (group != null)
+            {
+                group.alpha = 1;
+                group.interactable = true;
+                group.blocksRaycasts = true;
+            }
+
             chestCodePanel.SetActive(true);
         }
     }
