@@ -9026,13 +9026,15 @@ GameObject:
   m_Component:
   - component: {fileID: 823957279}
   - component: {fileID: 823957278}
+  - component: {fileID: 823957281}
+  - component: {fileID: 823957280}
   m_Layer: 0
   m_Name: AncientKey
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &823957278
 SpriteRenderer:
   serializedVersion: 3
@@ -9102,12 +9104,61 @@ Transform:
   m_GameObject: {fileID: 823957277}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.30274, y: 0.22343, z: 0}
-  m_LocalScale: {x: 0.05, y: 0.05, z: 1}
+  m_LocalPosition: {x: 13.508, y: 1.069, z: 0}
+  m_LocalScale: {x: 0.045404, y: 0.045404, z: 0.90808}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!58 &823957280
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823957277}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.5
+--- !u!114 &823957281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823957277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe8441e59d613b94fa1a4c9ec01ef0ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AncientKeyPickup
+  pickupPrompt: {fileID: 238974727}
 --- !u!1 &842626318
 GameObject:
   m_ObjectHideFlags: 0
@@ -26510,6 +26561,7 @@ MonoBehaviour:
   - {fileID: 1750400004}
   fragmentIcon: {fileID: 21300000, guid: 9c5d6d3369d4a8e4c8b8c251ed3602ef, type: 3}
   fragmentIcon2: {fileID: 21300000, guid: 847b0fea457bd9448b521f678ad4ad33, type: 3}
+  ancientKeyIcon: {fileID: 6078103054978886437, guid: 12a8e182b7e897b40ad31d0a68bc4cce, type: 3}
   itemDetailViewer: {fileID: 503649852}
 --- !u!4 &2002841702
 Transform:
@@ -26675,6 +26727,7 @@ GameObject:
   - component: {fileID: 2011932036}
   - component: {fileID: 2011932035}
   - component: {fileID: 2011932037}
+  - component: {fileID: 2011932038}
   m_Layer: 5
   m_Name: ChestCodePanel
   m_TagString: Untagged
@@ -26757,7 +26810,20 @@ MonoBehaviour:
   resultText: {fileID: 992919975}
   chestCodePanel: {fileID: 2011932033}
   chestAnimator: {fileID: 1021825071}
+  ancientKey: {fileID: 823957277}
   correctCode: 3142
+--- !u!225 &2011932038
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011932033}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!4 &2039891633 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 993517015142333031, guid: c75c69d1f4a33734892cb9529c24900d, type: 3}

@@ -1,14 +1,24 @@
-﻿using UnityEngine;
+﻿
+using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class AncientKeyPickup : MonoBehaviour
 {
+    public GameObject pickupPrompt;
+
     private bool playerInRange = false;
     private bool isCollected = false;
 
+    void Start()
+    {
+        if (pickupPrompt != null)
+            pickupPrompt.SetActive(false);
+    }
+
     void Update()
     {
-        if (playerInRange && !isCollected &&
+        if (playerInRange &&
+            !isCollected &&
             Keyboard.current != null &&
             Keyboard.current.cKey.wasPressedThisFrame)
         {
@@ -21,7 +31,9 @@ public class AncientKeyPickup : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerInRange = true;
-            Debug.Log("Đã đến gần chìa khóa cổ. Nhấn C để nhặt!");
+
+            if (pickupPrompt != null)
+                pickupPrompt.SetActive(true);
         }
     }
 
@@ -30,17 +42,26 @@ public class AncientKeyPickup : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerInRange = false;
+
+            if (pickupPrompt != null)
+                pickupPrompt.SetActive(false);
         }
     }
 
     void CollectKey()
     {
-        isCollected = true;
+        if (InventoryManager.Instance == null)
+            return;
 
         InventoryManager.Instance.AddItem("Chìa khóa cổ");
 
-        Debug.Log("Đã nhặt Chìa khóa cổ!");
+        isCollected = true;
+
+        if (pickupPrompt != null)
+            pickupPrompt.SetActive(false);
 
         gameObject.SetActive(false);
+
+        Debug.Log("Đã nhặt Chìa Khóa Cổ!");
     }
 }

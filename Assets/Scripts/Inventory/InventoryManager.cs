@@ -17,6 +17,7 @@ public class InventoryManager : MonoBehaviour
     [Header("Item Icons")]
     public Sprite fragmentIcon;
     public Sprite fragmentIcon2;
+    public Sprite ancientKeyIcon;
 
     [Header("Item Detail")]
     public ItemDetailViewer itemDetailViewer;
@@ -90,6 +91,9 @@ public class InventoryManager : MonoBehaviour
 
         else if (itemName == "Ghi chép của nhà khảo cổ 2")
             icon = fragmentIcon2;
+
+        else if (itemName == "Chìa khóa cổ")
+            icon = ancientKeyIcon;
 
         if (icon == null)
         {
