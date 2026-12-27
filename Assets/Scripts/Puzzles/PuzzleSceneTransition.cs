@@ -73,6 +73,9 @@ public class PuzzleSceneTransition : MonoBehaviour
 
         isLoading = true;
 
+        // Hoàn thành mục tiêu vào hầm thất của nhiệm vụ 3
+        QuestUIController.CompleteEnterDungeon();
+
         // Tìm Player trong Scene hiện tại
         GameObject player = GameObject.FindGameObjectWithTag("Player");
 
